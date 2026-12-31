@@ -3,7 +3,7 @@ import { Database, ShieldCheck, AlertTriangle, CheckCircle2, RefreshCw } from 'l
 import { supabase } from '../lib/supabase'
 import { useTable } from '../lib/hooks'
 import type { Dataset } from '../types'
-import { Badge, Card, SectionTitle, EmptyState, ErrorBanner } from '../components/ui'
+import { Badge, Card, EmptyState, ErrorBanner } from '../components/ui'
 import { timeAgo } from '../lib/utils'
 
 const DEMO_DATASETS = [

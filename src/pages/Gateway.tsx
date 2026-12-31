@@ -1,9 +1,8 @@
 import { useState } from 'react'
 import { Network, Send, ShieldAlert } from 'lucide-react'
-import { supabase } from '../lib/supabase'
 import { useTable } from '../lib/hooks'
 import type { ModelVersion, Worker } from '../types'
-import { Badge, Card, SectionTitle, EmptyState, ErrorBanner } from '../components/ui'
+import { Badge, Card, SectionTitle, EmptyState } from '../components/ui'
 import { isWorkerFresh } from '../lib/utils'
 
 export function Gateway() {

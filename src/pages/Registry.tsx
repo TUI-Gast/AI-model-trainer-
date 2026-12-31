@@ -3,7 +3,7 @@ import { Boxes, ShieldCheck, Ban, Rocket, Archive } from 'lucide-react'
 import { supabase } from '../lib/supabase'
 import { useTable } from '../lib/hooks'
 import type { ModelVersion } from '../types'
-import { Badge, Card, SectionTitle, EmptyState, ErrorBanner } from '../components/ui'
+import { Badge, Card, EmptyState, ErrorBanner } from '../components/ui'
 import { timeAgo, cn } from '../lib/utils'
 
 export function Registry() {

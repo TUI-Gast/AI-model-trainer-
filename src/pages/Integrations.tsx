@@ -3,7 +3,7 @@ import { Workflow, Plus, RefreshCw, CheckCircle2, XCircle, CircleDashed } from '
 import { supabase } from '../lib/supabase'
 import { useTable } from '../lib/hooks'
 import type { Integration } from '../types'
-import { Badge, Card, SectionTitle, ErrorBanner } from '../components/ui'
+import { Badge, Card, ErrorBanner } from '../components/ui'
 import { timeAgo } from '../lib/utils'
 
 const CATALOG: Array<{ provider: string; category: Integration['category']; ops: string[]; note: string }> = [

@@ -1,0 +1,7 @@
+project_id = "gast-omnibrain"
+
+[functions.training-bridge]
+verify_jwt = false
+
+[functions.inference-gateway]
+verify_jwt = false

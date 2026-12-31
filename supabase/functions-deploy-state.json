@@ -1,0 +1,13 @@
+{
+  "projectId": "74040219",
+  "functions": {
+    "inference-gateway": {
+      "hasChanged": false,
+      "hash": "4827917502d43389551a37c25aab24baa5c611247449a3254fae70be238440d8"
+    },
+    "training-bridge": {
+      "hasChanged": false,
+      "hash": "26658a434a16d12a955117b407fce6ce6ccc7f9b33b6fb1b9b695cdd0c64af0f"
+    }
+  }
+}

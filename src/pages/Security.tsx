@@ -1,5 +1,5 @@
 import { ShieldCheck, Lock, KeyRound, ScrollText } from 'lucide-react'
-import { Badge, Card, SectionTitle } from '../components/ui'
+import { Badge, Card } from '../components/ui'
 
 const CONTROLS = [
   {
